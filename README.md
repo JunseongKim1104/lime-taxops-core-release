@@ -1,14 +1,14 @@
 # Lime Tax Accounting - Integrated Management System
 
-## Latest version: v3.6.5
+## Latest version: v3.6.6
 
 ### Download
 - [Releases page](https://github.com/JunseongKim1104/lime-taxops-core-release/releases/latest)
 
 ### Installation
-1. Download lime-taxops-v3.6.5-setup.exe from Assets
+1. Download lime-taxops-v3.6.6-setup.exe from Assets
 2. Run the installer
 3. Launch from desktop shortcut
 
 ---
-Build date: 2026-11-20 07:47 KST
+Build date: 2026-11-29 02:00 KST
